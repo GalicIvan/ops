@@ -1,25 +1,22 @@
 <!doctype html><html lang="hr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ops centar</title><style>
+<meta name="robots" content="noindex,nofollow">
+<title>Status</title><style>
 :root{color-scheme:light dark}
-body{font:16px/1.5 -apple-system,system-ui,sans-serif;margin:0;padding:14px;max-width:760px}
-h1{font-size:19px;margin:0 0 2px} h2{font-size:18px;margin:26px 0 10px}
-h3{font-size:15px;margin:0 0 6px}
+body{font:16px/1.5 -apple-system,system-ui,sans-serif;margin:0;padding:16px;max-width:680px}
+h1{font-size:19px;margin:0 0 8px} h2{font-size:17px;margin:22px 0 8px}
 .pill{display:inline-block;padding:3px 10px;border-radius:999px;font-size:13px;font-weight:600}
 .ok{background:#d7f5dd;color:#11632a} .bad{background:#ffd9d9;color:#8b1a1a}
-.when{color:#777;font-size:12px;margin:6px 0 0}
-.card{border-radius:12px;padding:12px 14px;margin:10px 0;background:#f6f6f7}
-.card.wait{background:#fff6d6} .card.run{background:#e6f6ea}
-.card.stop{background:#ffe9e9} .card.next{background:#eef1fb}
-ul{margin:0;padding-left:18px} li{margin:6px 0}
-.id{display:block;color:#777;font-size:11px}
-.why{display:block;color:#8b1a1a;font-size:12px;margin-top:2px}
-.hint{color:#666;font-size:12px;margin:0 0 6px}
-footer{margin:26px 0 10px;color:#888;font-size:12px}
+.wait{background:#fff3cc;color:#7a5600} .unk{background:#eee;color:#555}
+.when{color:#777;font-size:12px;margin-left:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:8px;margin-top:6px}
+.num{background:#f5f5f6;border-radius:10px;padding:8px 10px}
+.num b{display:block;font-size:20px} .num span{color:#666;font-size:12px}
+p.note{color:#666;font-size:13px} footer{margin:26px 0 8px;color:#888;font-size:12px}
 </style></head><body>
-<h1>Ops centar</h1>
-<p><span class="pill ok">Sve radi</span></p>
-<p class="when">Osvježeno 30.12.2026 00:55</p>
-<section><h2>Fretto</h2><div class='card wait'><h3>Čeka tebe (1)</h3><p class='hint'>Pogledaj i reci da ili ne.</p><ul><li><b>Validate search accuracy and calibrate automatic Google fallback</b><span class='id'>FRETTO-ST04-02</span></li></ul></div><div class='card next'><h3>Sljedeće (3)</h3><ul><li><b>Navigacija bez ponovnog dohvata — cista implementacija na trenutni main</b><span class='id'>FRETTO-PERF-02</span></li><li><b>Complete isolated QA Overture monthly refresh and recovery acceptance</b><span class='id'>FRETTO-ST04-03</span></li><li><b>Verify TanStack Query integration and final Stage 04 acceptance</b><span class='id'>FRETTO-ST04-04</span></li></ul></div><div class='card done'><h3>Gotovo (8 od 12)</h3><ul><li><b>Dvije nezavisne radne trake na Macu — jedan worker za Statly, jedan za Fretto</b><span class='id'>JOEY-LANES-01</span></li><li><b>Joey delegation lane setup (completed)</b><span class='id'>JOEY-DELEGATION-01</span></li><li><b>Local HTTP baseline for Company Directory search (retired as superseded)</b><span class='id'>FRETTO-ST04-01B</span></li></ul></div></section><section><h2>Statly</h2><div class='card wait'><h3>Čeka tebe (3)</h3><p class='hint'>Pogledaj i reci da ili ne.</p><ul><li><b>Provision and deploy the isolated shared staging environment</b><span class='id'>STATLY-REL-002</span><span class=why>Please choose the REL-002 staging topology: (A) the ticket&#x27;s persistent shared Supabase `statly-relaunch` branch, or (B) the Dec 22 no-new-p</span></li><li><b>Fix the diagnosed Analytics report-creation failure</b><span class='id'>STATLY-REL-004</span></li><li><b>Extend Admin Center for canonical challenge authoring and scheduling</b><span class='id'>STATLY-REL-008</span><span class=why>CODEX_TICKET_BROWSER_WS_ENDPOINT nije konfiguriran (vanjski resurs, imenovan)</span></li></ul></div><div class='card run'><h3>Radi sada (1)</h3><ul><li><b>Deliver guest-first Daily Challenge and secure registration handoff</b><span class='id'>STATLY-REL-005</span></li></ul></div><div class='card next'><h3>Sljedeće (27)</h3><ul><li><b>Record authoritative XP, levels, streaks and progress idempotently</b><span class='id'>STATLY-REL-006</span></li><li><b>Publish the scheduled challenge at 08:00 Sarajevo and archive it to Library</b><span class='id'>STATLY-REL-007</span></li><li><b>Add public nicknames, Monday leaderboards and privacy-safe result sharing</b><span class='id'>STATLY-REL-009</span></li></ul><p class='hint'>i još 24 na čekanju</p></div><div class='card stop'><h3>Zastalo (1)</h3><ul><li><b>Consolidate Supabase branch divergence into main without production risk</b><span class='id'>SF-SUPABASE-CONSOLIDATION-01</span><span class=why>ticket executor failed safely: Codex session left process-group members after termination: 62438; worktrees retained: [&#x27;RETAINED /Users/ivan</span></li></ul></div><div class='card done'><h3>Gotovo (2 od 36)</h3><ul><li><b>Reproduce and diagnose the Analytics report-creation defect safely</b><span class='id'>STATLY-REL-003</span></li><li><b>Correct development-path production guardrails</b><span class='id'>STATLY-REL-001</span></li></ul></div></section>
-<footer>Automatski iz Vaulta, svakih 15 minuta.</footer>
+<h1>Status</h1>
+<p><span class="pill bad">Treba pažnja</span><span class="when">osvježeno 30.12.2026 01:01</span></p>
+<section><h2>Fretto</h2><p><span class='pill ok'>radi</span><span class='when'>zadnji zapis prije 0 min</span></p><div class='grid'><div class='num'><b>0</b><span>u radu</span></div><div class='num'><b>1</b><span>čeka tebe</span></div><div class='num'><b>3</b><span>spremno</span></div><div class='num'><b>0</b><span>zastalo</span></div><div class='num'><b>8</b><span>gotovo</span></div></div></section><section><h2>Software Factory Live Acceptance</h2><p><span class='pill unk'>nepoznato</span><span class='when'>nema zapisa</span></p><div class='grid'><div class='num'><b>0</b><span>u radu</span></div><div class='num'><b>0</b><span>čeka tebe</span></div><div class='num'><b>0</b><span>spremno</span></div><div class='num'><b>0</b><span>zastalo</span></div><div class='num'><b>3</b><span>gotovo</span></div></div></section><section><h2>Statly</h2><p><span class='pill ok'>radi</span><span class='when'>zadnji zapis prije 1 min</span></p><div class='grid'><div class='num'><b>1</b><span>u radu</span></div><div class='num'><b>3</b><span>čeka tebe</span></div><div class='num'><b>27</b><span>spremno</span></div><div class='num'><b>1</b><span>zastalo</span></div><div class='num'><b>2</b><span>gotovo</span></div></div></section>
+<p class="note">Detalji, dokazi i odluke dolaze u Hermes chat.</p>
+<footer>Automatski iz Vaulta, svakih 15 minuta. Bez internih podataka.</footer>
 </body></html>
